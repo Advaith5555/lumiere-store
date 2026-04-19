@@ -1,0 +1,17 @@
+{
+  "name": "Lumière",
+  "short_name": "Lumière",
+  "description": "Considered objects for everyday rituals",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FBF9F4",
+  "theme_color": "#1C1A14",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

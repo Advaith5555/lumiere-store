@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="Lumiere">
+  <rect width="48" height="48" rx="14" fill="#FBF9F4"/>
+  <rect x="2" y="2" width="44" height="44" rx="13" fill="none" stroke="#1C1A14" stroke-width="1"/>
+  <path d="M17 15v14.5q0 2.5 2.5 2.5H31" fill="none" stroke="#1C1A14" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="31" cy="15" r="2.25" fill="#1C1A14"/>
+</svg>
